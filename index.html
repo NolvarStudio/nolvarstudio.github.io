@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-ZcFvoJsdbpzBZu7kfEjt/BURXVtJGCFlNOORaMv/yVs='; font-src 'self'; script-src 'sha256-H9FX66xgdUQTjlBahQAij6WFu66lgDvO9zqPlvZ32lM='; img-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-fmuHWazqgwYE//v04Cz3qshURAnZq3SJ73aENfe6dsY='; font-src 'self'; script-src 'sha256-H9FX66xgdUQTjlBahQAij6WFu66lgDvO9zqPlvZ32lM='; img-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nolvar Studio</title>
@@ -119,15 +119,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .inl{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 footer{border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
 footer .in{display:flex;justify-content:space-between;align-items:center;gap:12px 28px;flex-wrap:wrap;padding-block:24px}
-.social{display:flex;gap:24px;flex-wrap:wrap}
-.social a{text-decoration:none;color:var(--soft);padding-block:12px;transition:color .2s}
-.social a:hover{color:var(--ink)}
 .linkbtn{background:none;border:0;color:var(--soft);font:inherit;cursor:pointer;padding:12px 0}
 .linkbtn:hover{color:var(--ink)}
 dialog{max-width:640px;width:calc(100% - 32px);background:#151516;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:32px}
 dialog::backdrop{background:rgba(0,0,0,.7)}
 dialog h2{font-size:28px;margin:0 0 18px}
 dialog p{color:#bdbab4;margin:0 0 12px;font-size:15px}
+dialog .upd{color:var(--soft);font-size:13px;margin:18px 0 0}
 dialog strong{color:var(--ink);font-weight:500}
 .close{float:right;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;min-height:40px;padding:0 16px;font:inherit;font-size:14px;cursor:pointer}
 @media(max-width:900px){.grid3{grid-template-columns:minmax(0,1fr)}.split,.about{grid-template-columns:minmax(0,1fr)}}
@@ -213,7 +211,7 @@ dialog strong{color:var(--ink);font-weight:500}
     <div class="points">
       <div><strong>Your brand only</strong><p>Delivered under your name, with no Nolvar mark anywhere.</p></div>
       <div><strong>We never contact your clients</strong><p>Everything runs through you.</p></div>
-      <div><strong>Confidential by default</strong><p>We sign your NDA, or use ours.</p></div>
+      <div><strong>Confidential by default</strong><p>We sign your NDA before work starts.</p></div>
       <div><strong>Steady supply</strong><p>A fixed monthly volume, so you can plan creative ahead.</p></div>
     </div>
   </section>
@@ -257,11 +255,6 @@ dialog strong{color:var(--ink);font-weight:500}
 <footer>
   <div class="in">
     <span>© 2026 Nolvar Studio</span>
-    <nav class="social" aria-label="Social">
-      <a rel="noopener noreferrer" href="https://instagram.com/nolvarstudio">Instagram</a>
-      <a rel="noopener noreferrer" href="https://x.com/nolvarstudio">X</a>
-      <a rel="noopener noreferrer" href="https://youtube.com/@nolvarstudio">YouTube</a>
-    </nav>
     <button class="linkbtn" id="openPrivacy" type="button">Privacy</button>
   </div>
 </footer>
@@ -269,13 +262,17 @@ dialog strong{color:var(--ink);font-weight:500}
 <dialog id="privacy" aria-labelledby="ptitle">
   <button class="close" id="closePrivacy" type="button">Close</button>
   <h2 id="ptitle">Privacy notice</h2>
+  <p>This notice covers visitors to this site and people we contact by email.</p>
   <p><strong>Who we are.</strong> Nolvar Studio, run by Mario Gjurra. Contact: <a class="inl em" data-u="mario" data-d="nolvarstudio.com" href="#contact">mario at nolvarstudio dot com</a>.</p>
   <p><strong>What we collect.</strong> Business contact details of people at companies we may work with: name, job title, company, business email address and the company's public ads. We get them from public sources such as company websites, LinkedIn and Meta's Ad Library, and from business contact databases.</p>
   <p><strong>Why.</strong> To contact businesses about our ad creative services. The legal basis is our legitimate interest in business-to-business marketing (Article 6(1)(f) GDPR). We send a few relevant messages and stop when asked.</p>
   <p><strong>How long.</strong> Up to 12 months after our last contact, unless you become a client.</p>
-  <p><strong>Who else sees it.</strong> Our email and outreach providers process it on our behalf. We don't sell data.</p>
-  <p><strong>Your rights.</strong> You can ask to see, correct or delete your data, or object to being contacted, by replying to any of our emails or writing to <a class="inl em" data-u="mario" data-d="nolvarstudio.com" href="#contact">mario at nolvarstudio dot com</a>. Opt-outs are handled the same day. You can also complain to your data protection authority.</p>
+  <p><strong>Who else sees it.</strong> Our email and outreach providers process it on our behalf. Some are based outside the EU. Those transfers are covered by the standard contractual clauses in our contracts with them. We don't sell data.</p>
+  <p><strong>No automated decisions.</strong> We don't use your data for automated decision-making or profiling.</p>
+  <p><strong>Your right to object.</strong> You can object to being contacted at any time, without giving a reason. Reply to any of our emails or write to <a class="inl em" data-u="mario" data-d="nolvarstudio.com" href="#contact">mario at nolvarstudio dot com</a>. We stop the same day and delete your details. We keep only your email address on a do-not-contact list, so we don't write to you again.</p>
+  <p><strong>Your other rights.</strong> You can ask to see, correct or delete your data, or ask us to limit how we use it, at the same address. You can also complain to your data protection authority.</p>
   <p><strong>This website</strong> uses no cookies and no analytics.</p>
+  <p class="upd">Last updated 2 December 2026.</p>
 </dialog>
 
 <script>
